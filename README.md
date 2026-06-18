@@ -114,5 +114,3 @@ Full rationale: [`retention_strategy.md`](retention_strategy.md)
 - **New Customers** with high first-order AOV (e.g., CUST00019 with ₹2,719 in 3 orders) should be fast-tracked to Loyal treatment.
 
 ---
-
-*This repository is Part 2 and is fully self-contained. No other repository is required to evaluate it.*
